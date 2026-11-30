@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CutoutFlow - 100% On-Device AI Background Remover</title>
+  <meta name="description" content="Instant studio-grade AI background removal on your device. 100% private, offline, unlimited batch processing, stickers, and landmark placement. Free forever on Android.">
+  <meta name="keywords" content="background remover, cutout, on-device AI, batch background removal, photo editor, Android, free background removal">
+  <meta property="og:title" content="CutoutFlow - Instant AI Background Remover">
+  <meta property="og:description" content="100% On-Device AI Background Removal. Unlimited batch processing, stickers, and world landmarks. Free on Google Play.">
+  <meta property="og:image" content="assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#090a10">
+  
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="assets/icon.png" alt="CutoutFlow Icon" class="brand-icon">
+        <span class="brand-name">CutoutFlow</span>
+        <span class="brand-tag">AI Studio</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#showcase">Interactive Demo</a>
+        <a href="#landmarks">Landmarks</a>
+        <a href="#privacy">Privacy</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="https://play.google.com/store/apps/details?id=com.cooldude.cutoutflow" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <svg class="play-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186c-.328-.31-.518-.748-.518-1.233V3.047c0-.485.19-.923.517-1.233zM15.207 13.414l2.122-2.121-12.72-7.344 10.598 9.465zm0-2.828L4.609 1.121 17.329 8.465l-2.122 2.121zm1.414 1.414l3.535 2.041c.602.348.809 1.119.462 1.721-.125.216-.312.387-.534.484l-3.463-4.246z"/>
+          </svg>
+          <span>Get on Google Play</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-content">
+      <div class="badge-pill">
+        <span class="pulse-dot"></span>
+        <span>100% On-Device AI • Free & Private</span>
+      </div>
+
+      <h1 class="hero-title">
+        Remove Backgrounds.<br>
+        <span class="gradient-text">Instantly & On-Device.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Studio-grade background removal powered by local BiRefNet neural AI. No server uploads, zero monthly subscriptions, and no resolution caps. Batch cut out entire catalogues, create die-cut stickers, and place subjects in world landmarks with pixel precision.
+      </p>
+
+      <!-- Main Play Store CTA -->
+      <div class="hero-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.cooldude.cutoutflow" target="_blank" rel="noopener noreferrer" class="playstore-btn">
+          <div class="playstore-icon-wrapper">
+            <svg viewBox="0 0 512 512" width="28" height="28">
+              <path fill="#4285F4" d="M32.5 16.5C24.7 24.8 20 37.1 20 52.4v407.2c0 15.3 4.7 27.6 12.5 35.9L236.2 256 32.5 16.5z"/>
+              <path fill="#FBBC04" d="M345.8 365.6l-109.6-109.6L32.5 495.5c4.7 2.6 10.8 4.1 17.7 4.1 10.1 0 20.9-3.9 31.2-9.8l264.4-124.2z"/>
+              <path fill="#EA4335" d="M32.5 16.5L236.2 256 345.8 146.4 81.4 22.2C71.1 16.3 60.3 12.4 50.2 12.4c-6.9 0-13 1.5-17.7 4.1z"/>
+              <path fill="#34A853" d="M441.4 233.1L345.8 146.4 236.2 256l109.6 109.6 95.6-86.7c15.5-14.1 15.5-31.7 0-45.8z"/>
+            </svg>
+          </div>
+          <div class="playstore-text">
+            <span class="subtext">GET IT ON</span>
+            <span class="maintext">Google Play</span>
+          </div>
+        </a>
+
+        <a href="#showcase" class="btn btn-secondary">
+          <span>Try Interactive Demo</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">⚡</span>
+          <span class="trust-text">Offline Neural AI</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🔒</span>
+          <span class="trust-text">Zero Cloud Uploads</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">💎</span>
+          <span class="trust-text">Original Resolution</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🏷️</span>
+          <span class="trust-text">100% Free Forever</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Interactive Comparison Slider Section -->
+  <section class="section showcase-section" id="showcase">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">See the Precision in Action</h2>
+        <p class="section-subtitle">Slide horizontally to inspect clean edge extraction, preserved hair/textures, and transparent alpha output.</p>
+      </div>
+
+      <div class="comparison-card">
+        <div class="comparison-container" id="comparisonSlider">
+          <!-- Background / Cutout with Checkerboard -->
+          <div class="slider-layer layer-after">
+            <div class="checker-bg"></div>
+            <img src="assets/slider_after.png" alt="After AI Background Removal" class="slider-img">
+          </div>
+
+          <!-- Foreground / Original Scene (Clipped by Slider) -->
+          <div class="slider-layer layer-before" id="beforeLayer">
+            <img src="assets/slider_before.jpg" alt="Before Background Removal" class="slider-img">
+          </div>
+
+          <!-- Divider Handle -->
+          <div class="slider-handle" id="sliderHandle">
+            <div class="handle-line"></div>
+            <div class="handle-knob">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="slider-badge badge-left">Original Scene</div>
+          <div class="slider-badge badge-right">Clean Cutout</div>
+        </div>
+        <p class="slider-hint">Drag the slider or tap anywhere to compare</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Features Grid -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="badge-pill mb-12">Built Different</div>
+        <h2 class="section-title">Everything You Need for Pro Cutouts</h2>
+        <p class="section-subtitle">Crafted without paywalls, subscriptions, or intrusive data collection.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🧠</div>
+          <h3 class="feature-title">On-Device AI Engine</h3>
+          <p class="feature-desc">Powered by BiRefNet INT8 ONNX running directly on your phone's hardware. Lightning-fast inference with no server lag or internet connection needed.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">📚</div>
+          <h3 class="feature-title">Batch Processing Queue</h3>
+          <p class="feature-desc">Select dozens of product or portrait photos at once. Process in the background, monitor progress, and review Before/After sliders across the entire batch.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🏛️</div>
+          <h3 class="feature-title">World Landmarks & Ambient Scenes</h3>
+          <p class="feature-desc">Instantly teleport subjects to iconic world destinations—Taj Mahal, Eiffel Tower, Colosseum, Mount Fuji—or cozy ambient cafe and golden beach scenes.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">✥</div>
+          <h3 class="feature-title">Interactive Move & Scale</h3>
+          <p class="feature-desc">1-finger drag and 2-finger pinch directly on the canvas to place subjects naturally. Use one-tap presets like "Ground / Stand" to anchor feet to the floor.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🏷️</div>
+          <h3 class="feature-title">Die-Cut Stickers & Shadows</h3>
+          <p class="feature-desc">Generate vinyl die-cut stickers with smooth white border outlines and subtle drop shadows, or add photorealistic studio contact floor shadows.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🛡️</div>
+          <h3 class="feature-title">Complete Privacy Guarantee</h3>
+          <p class="feature-desc">Your personal and product photos never leave your device. Zero telemetry, no account required, and no hidden subscriptions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- World Landmarks Showcase -->
+  <section class="section landmarks-section" id="landmarks">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="badge-pill mb-12">Curated Backdrops</div>
+        <h2 class="section-title">Teleport Yourself Anywhere</h2>
+        <p class="section-subtitle">Choose from iconic global monuments and aesthetic lifestyle settings.</p>
+      </div>
+
+      <div class="landmarks-grid">
+        <div class="landmark-card">
+          <div class="landmark-img-wrapper">
+            <img src="assets/taj_mahal.jpg" alt="Taj Mahal Background" loading="lazy">
+            <div class="landmark-overlay">
+              <span class="landmark-badge">Agra, India</span>
+              <h4 class="landmark-name">Taj Mahal</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="landmark-card">
+          <div class="landmark-img-wrapper">
+            <img src="assets/eiffel_tower.jpg" alt="Eiffel Tower Background" loading="lazy">
+            <div class="landmark-overlay">
+              <span class="landmark-badge">Paris, France</span>
+              <h4 class="landmark-name">Eiffel Tower</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="landmark-card">
+          <div class="landmark-img-wrapper">
+            <img src="assets/coffee_shop.jpg" alt="Cozy Cafe Ambient Background" loading="lazy">
+            <div class="landmark-overlay">
+              <span class="landmark-badge">Lifestyle & Bokeh</span>
+              <h4 class="landmark-name">Cozy Cafe Interior</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section how-it-works-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Three Steps to Perfection</h2>
+        <p class="section-subtitle">From raw camera snap to studio catalogue in seconds.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Select Your Photos</h3>
+          <p class="step-desc">Pick one photo or select an entire batch from your gallery. CutoutFlow supports full-resolution camera captures.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3 class="step-title">On-Device AI Magic</h3>
+          <p class="step-desc">The neural model isolates the subject with sub-pixel edge fidelity, keeping fine hair, laces, and semi-transparent edges intact.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Place, Style & Save</h3>
+          <p class="step-desc">Choose a landmark, transparent canvas, or white marketplace backdrop. Move and scale freely, then export in full HD.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy Callout -->
+  <section class="section privacy-section" id="privacy">
+    <div class="container">
+      <div class="privacy-box">
+        <div class="privacy-icon">🔒</div>
+        <div class="privacy-content">
+          <h3 class="privacy-title">Your Photos Stay On Your Phone</h3>
+          <p class="privacy-desc">
+            Unlike cloud-based background removers that upload your personal gallery to external servers, CutoutFlow runs 100% on your device using hardware-accelerated on-device neural runtimes. No accounts, no tracking, and no internet required.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA Banner -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-glow"></div>
+        <h2 class="cta-title">Start Removing Backgrounds Now</h2>
+        <p class="cta-subtitle">Download CutoutFlow for free on Google Play. Zero subscriptions, zero watermark caps.</p>
+        
+        <div class="cta-btn-wrapper">
+          <a href="https://play.google.com/store/apps/details?id=com.cooldude.cutoutflow" target="_blank" rel="noopener noreferrer" class="playstore-btn playstore-btn-lg">
+            <div class="playstore-icon-wrapper">
+              <svg viewBox="0 0 512 512" width="32" height="32">
+                <path fill="#4285F4" d="M32.5 16.5C24.7 24.8 20 37.1 20 52.4v407.2c0 15.3 4.7 27.6 12.5 35.9L236.2 256 32.5 16.5z"/>
+                <path fill="#FBBC04" d="M345.8 365.6l-109.6-109.6L32.5 495.5c4.7 2.6 10.8 4.1 17.7 4.1 10.1 0 20.9-3.9 31.2-9.8l264.4-124.2z"/>
+                <path fill="#EA4335" d="M32.5 16.5L236.2 256 345.8 146.4 81.4 22.2C71.1 16.3 60.3 12.4 50.2 12.4c-6.9 0-13 1.5-17.7 4.1z"/>
+                <path fill="#34A853" d="M441.4 233.1L345.8 146.4 236.2 256l109.6 109.6 95.6-86.7c15.5-14.1 15.5-31.7 0-45.8z"/>
+              </svg>
+            </div>
+            <div class="playstore-text">
+              <span class="subtext">GET IT ON</span>
+              <span class="maintext">Google Play</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <div class="brand">
+          <img src="assets/icon.png" alt="CutoutFlow" class="brand-icon">
+          <span class="brand-name">CutoutFlow</span>
+        </div>
+        <p class="footer-tagline">Studio-Grade On-Device AI Background Remover</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.cooldude.cutoutflow" target="_blank" rel="noopener noreferrer">Google Play Store</a>
+        <a href="#features">Features</a>
+        <a href="#showcase">Demo</a>
+        <a href="#privacy">Privacy</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CutoutFlow. All processing takes place on-device.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
