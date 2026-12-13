@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banana Studio – Lossless Watermark Remover</title>
+    <meta name="description" content="Remove Nano Banana and Gemini watermarks automatically and losslessly on Android. Download Banana Studio on Google Play." />
+    <link rel="icon" type="image/png" href="assets/ic_launcher_logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <div class="brand">
+                <img src="assets/ic_launcher_logo.png" alt="Banana Studio logo" class="brand-icon" />
+                <div>
+                    <div class="brand-title">Banana Studio</div>
+                    <div class="brand-subtitle">Image Restoration Studio</div>
+                </div>
+            </div>
+            <a
+                href="https://play.google.com/store/apps/details?id=com.cooldude.bananawatermarkremover"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+            >
+                Get App
+            </a>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <div class="hero-copy">
+                    <h1>Clean your images.</h1>
+                    <p class="hero-subtitle">
+                        Remove unwanted watermarks automatically while preserving original image quality.
+                    </p>
+                    <div class="cta-row">
+                        <a
+                            href="https://play.google.com/store/apps/details?id=com.cooldude.bananawatermarkremover"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary"
+                        >
+                            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734c0-.382.218-.72.61-.92zm11.596 11.6l2.685 2.685-10.89 6.238 8.205-8.923zm3.78-1.92c.46.263.68.613.68.999 0 .386-.22.736-.68.999l-2.304 1.32-2.888-2.888 2.888-2.888 2.304 1.459zM6.998 1.663l10.89 6.238-2.685 2.685-8.205-8.923z" />
+                            </svg>
+                            Get it on Google Play
+                        </a>
+                    </div>
+                    <div class="compat-note">
+                        <img src="assets/gemini_logo.webp" alt="Gemini logo" class="compat-icon" />
+                        <span>Optimized for Nano Banana &amp; Gemini images</span>
+                    </div>
+                </div>
+
+                <div class="comparison-block">
+                    <div class="comparison-header">
+                        <h2>See the difference</h2>
+                        <p>Automatic detection. Precise reconstruction.</p>
+                    </div>
+
+                    <div
+                        class="compare-slider"
+                        id="compareSlider"
+                        role="slider"
+                        tabindex="0"
+                        aria-label="Before and after watermark removal comparison"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        aria-valuenow="50"
+                        style="--split: 50%;"
+                    >
+                        <img
+                            src="assets/demo_after.webp"
+                            alt="Clean image with watermark removed"
+                            class="compare-img compare-img-after"
+                            draggable="false"
+                        />
+                        <div class="compare-before-wrap">
+                            <img
+                                src="assets/demo_before.webp"
+                                alt="Original image with Nano Banana watermark"
+                                class="compare-img compare-img-before"
+                                draggable="false"
+                            />
+                        </div>
+
+                        <span class="badge badge-original">ORIGINAL</span>
+                        <span class="badge badge-clean">CLEAN</span>
+
+                        <div class="compare-divider" aria-hidden="true">
+                            <div class="compare-handle">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="8 7 3 12 8 17"></polyline>
+                                    <polyline points="16 7 21 12 16 17"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="capabilities" aria-label="Capabilities">
+                <div class="capability">
+                    <span class="cap-dot"></span>
+                    <span>Automatic Detection</span>
+                </div>
+                <div class="capability">
+                    <span class="cap-dot"></span>
+                    <span>Precise Masking</span>
+                </div>
+                <div class="capability">
+                    <span class="cap-dot"></span>
+                    <span>Batch Processing</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>Banana Studio – Lossless Watermark Remover</span>
+            <a
+                href="https://play.google.com/store/apps/details?id=com.cooldude.bananawatermarkremover"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Download on Google Play
+            </a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
