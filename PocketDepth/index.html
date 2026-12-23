@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pocket Depth Studio — Turn Photos Into Depth Maps</title>
+  <meta name="description" content="Generate precision depth maps, interactive 3D parallax previews, and lens bokeh directly on your Android device—100% offline and private." />
+  <link rel="icon" type="image/webp" href="assets/ic_launcher.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/ic_launcher.webp" alt="Pocket Depth Studio icon" class="brand-icon" />
+        <span>Pocket Depth Studio</span>
+      </a>
+      <a
+        href="https://play.google.com/store/apps/details?id=com.cooldude.pocketdepthstudio"
+        class="btn btn-sm btn-primary"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Get on Google Play
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">100% On-device Processing • No Cloud Uploads</div>
+          <h1>Turn Photos Into <span>Depth Maps</span></h1>
+          <p class="lead">
+            Create precision depth maps, interactive 3D parallax scenes, and DSLR-style lens bokeh right on your phone—completely offline, private, and fast.
+          </p>
+          <div class="cta-row">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.cooldude.pocketdepthstudio"
+              class="btn btn-primary btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+              </svg>
+              Download on Google Play
+            </a>
+            <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+          </div>
+          <p class="meta">Free on Android • Optional one-time Pro upgrade to remove ads</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="compare-card" id="compareCard">
+            <img src="assets/alley_depth.png" alt="Generated depth map of a cobblestone alleyway" class="compare-img" draggable="false" />
+            <div class="compare-overlay" id="compareOverlay">
+              <img src="assets/alley.jpg" alt="Original photograph of a cobblestone alleyway" class="compare-img" draggable="false" />
+            </div>
+            <div class="compare-handle" id="compareHandle" aria-hidden="true">
+              <div class="compare-knob">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </div>
+            <input
+              type="range"
+              min="2"
+              max="98"
+              value="50"
+              class="compare-range"
+              id="compareRange"
+              aria-label="Compare original photo and depth map"
+            />
+            <span class="img-label label-left">Original</span>
+            <span class="img-label label-right">Depth Map</span>
+          </div>
+          <p class="hint">Drag the slider to compare original vs. depth map</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Everything you need for depth</h2>
+          <p>A complete creative toolkit designed for photographers, 3D artists, and VFX creators.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="icon-wrap">◐</div>
+            <h3>Depth Map Editor</h3>
+            <p>Compare with a split slider, side-by-side view, or overlay. Switch between Grayscale, Turbo, and Inferno palettes, adjust clipping and contrast, invert, and undo/redo effortlessly.</p>
+          </article>
+          <article class="card">
+            <div class="icon-wrap">◈</div>
+            <h3>3D Parallax Studio</h3>
+            <p>Turn still photos into interactive 2.5D scenes. Drag to tilt or enable Auto Orbit with Orbital, Pan, Tilt, and Dolly modes plus built-in edge inpainting.</p>
+          </article>
+          <article class="card">
+            <div class="icon-wrap">◎</div>
+            <h3>Lens Bokeh &amp; Refocus</h3>
+            <p>Tap anywhere on your image to refocus after capture. Dial in aperture from f/1.4 to f/11, adjust focus range and highlight bloom, and preview the Focus Map overlay.</p>
+          </article>
+          <article class="card">
+            <div class="icon-wrap">⤓</div>
+            <h3>Pro Export Formats</h3>
+            <p>Save to any folder on your device as 8-bit PNG, 16-bit PNG, 32-bit float EXR for Blender/VFX, or raw float32 NPZ archives at original or half resolution.</p>
+          </article>
+          <article class="card">
+            <div class="icon-wrap">▣</div>
+            <h3>Local Project Library</h3>
+            <p>Keep every depth map organized on your device. Search by name, sort by recent, oldest, or alphabetical, and reopen any project for further editing.</p>
+          </article>
+          <article class="card">
+            <div class="icon-wrap">⛨</div>
+            <h3>100% Private &amp; Offline</h3>
+            <p>No account required, no cloud uploads, and no server queues. All processing happens locally on your Android device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="formats">
+      <div class="container formats-box">
+        <div>
+          <h2>Built for your creative workflow</h2>
+          <p>Export clean, high-precision depth maps ready for compositing, 3D displacement, photo editing, and research.</p>
+        </div>
+        <div class="pill-group">
+          <span class="pill">PNG 8-bit</span>
+          <span class="pill">PNG 16-bit</span>
+          <span class="pill">EXR 32-bit Float</span>
+          <span class="pill">NPZ Raw Depth</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <div class="container bottom-cta-inner">
+        <h2>Ready to explore depth in your photos?</h2>
+        <p>Start free today on Android. Upgrade once anytime to remove all ads forever.</p>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.cooldude.pocketdepthstudio"
+          class="btn btn-primary btn-lg"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Get Pocket Depth Studio
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Pocket Depth Studio</span>
+      <a
+        href="https://play.google.com/store/apps/details?id=com.cooldude.pocketdepthstudio"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Google Play
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    const range = document.getElementById('compareRange');
+    const overlay = document.getElementById('compareOverlay');
+    const handle = document.getElementById('compareHandle');
+
+    function updateSplit(val) {
+      overlay.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
+      handle.style.left = `${val}%`;
+    }
+
+    range.addEventListener('input', (e) => updateSplit(e.target.value));
+    updateSplit(range.value);
+  </script>
+</body>
+</html>
